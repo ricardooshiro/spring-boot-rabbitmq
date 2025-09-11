@@ -1,0 +1,14 @@
+Exchanges
+   pagto-request-exchange
+   pagto-response-erro-exchange
+   pagto-response-sucesso-exchange
+
+      Routing key
+         pagto-request-queue-route-key
+         pagto-response-erro-queue-route-key
+         pagto-response-sucesso-queue-route-key
+
+            Queues
+               pagto-request-queue
+               pagto-response-erro-queue
+               pagto-response-sucesso-queue

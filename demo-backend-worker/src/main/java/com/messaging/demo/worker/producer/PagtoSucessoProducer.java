@@ -11,7 +11,7 @@ public class PagtoSucessoProducer {
 
     public void gerarResposta(String mensagem) {
         amqpTemplate.convertAndSend("pagto-response-sucesso-exchange",
-                "pagto-response-sucesso-queue-route-key\t",
+                "pagto-response-sucesso-queue-route-key",
                 mensagem);
     }
 }
